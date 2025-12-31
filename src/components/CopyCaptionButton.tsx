@@ -8,7 +8,7 @@ interface CopyCaptionButtonProps {
 const CopyCaptionButton: React.FC<CopyCaptionButtonProps> = ({ goals, role }) => {
   const handleCopy = async () => {
     const filteredGoals = goals.filter(Boolean);
-    const caption = `🎯 My 2025 goals as a ${role || "[your role]"}\n\n${filteredGoals.map(g => `• ${g}`).join("\n")}\n\nConsistency > motivation.`;
+    const caption = `🎯 My 2026 goals as a ${role || "[your role]"}\n\n${filteredGoals.map(g => `• ${g}`).join("\n")}\n\nConsistency > motivation.`;
     await navigator.clipboard.writeText(caption);
   };
 

@@ -33,7 +33,7 @@ const Home = () => {
   );
 
   const [quote, setQuote] = useState<string>(quotes[0]);
-  const year = 2025;
+  const year = 2026;
 
   const handleRefreshQuote = async () => {
     setIsRefreshing(true);
@@ -51,7 +51,7 @@ const Home = () => {
           <div className="inline-flex items-center justify-center gap-3 mb-4">
             <Sparkles className="w-8 h-8 text-indigo-500 animate-pulse" />
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold bg-gradient-to-r from-indigo-600 to-purple-600 bg-clip-text text-transparent">
-              Vision 2025
+              Vision 2026
             </h1>
             <Target className="w-8 h-8 text-purple-500 animate-bounce" />
           </div>

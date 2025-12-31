@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "New Year Goals Mini App",
-  description: "Set, visualize, and share your goals for an extraordinary 2025.",
+  description: "Set, visualize, and share your goals for an extraordinary 2026.",
 };
 
 export default function RootLayout({
